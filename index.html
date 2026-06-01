@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crystal Beauty | Luxury Makeup Boutique</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --gold:#d4af37;
+    --black:#0e0e0e;
+    --soft:#f8f6f3;
+    --gray:#777;
+    --glass:rgba(255,255,255,.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#080808;
+    color:white;
+    overflow-x:hidden;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* NAV */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+    backdrop-filter:blur(15px);
+    background:rgba(0,0,0,.45);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+}
+
+.logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    color:var(--gold);
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--gold);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:850px;
+    padding:20px;
+}
+
+.hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:5rem;
+    margin-bottom:15px;
+    color:white;
+}
+
+.hero span{
+    color:var(--gold);
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.8;
+    color:#ddd;
+}
+
+.btn{
+    margin-top:35px;
+    display:inline-block;
+    padding:15px 40px;
+    background:var(--gold);
+    color:black;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+/* SECTION */
+
+section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3rem;
+    color:var(--gold);
+}
+
+.section-title p{
+    color:#bbb;
+}
+
+/* ABOUT */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:25px;
+}
+
+.about-text p{
+    color:#ccc;
+    line-height:1.8;
+}
+
+/* PRODUCTS */
+
+.filters{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.filters button{
+    background:none;
+    border:1px solid var(--gold);
+    color:white;
+    padding:10px 20px;
+    margin:5px;
+    cursor:pointer;
+    border-radius:30px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:var(--glass);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:var(--gold);
+    font-weight:bold;
+}
+
+/* BRANCH */
+
+.branch{
+    background:#111;
+    border-radius:30px;
+    text-align:center;
+    padding:60px;
+}
+
+.branch h3{
+    font-size:2.5rem;
+    color:var(--gold);
+    margin-bottom:15px;
+}
+
+/* LOCATION */
+
+.location-box{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.map iframe{
+    width:100%;
+    height:350px;
+    border:none;
+    border-radius:20px;
+}
+
+/* CONTACT */
+
+.contact{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,textarea{
+    margin-bottom:15px;
+    padding:15px;
+    background:#111;
+    border:none;
+    color:white;
+    border-radius:12px;
+}
+
+button{
+    padding:15px;
+    border:none;
+    background:var(--gold);
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:12px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#888;
+}
+
+/* ANIMATION */
+
+.reveal{
+    opacity:0;
+    transform:translateY(50px);
+    transition:1s;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.about,
+.contact,
+.location-box{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Crystal Beauty</div>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#sucursal">Sucursal</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <h1>Luxury <span>Makeup</span> Boutique</h1>
+        <p>
+            Belleza de inspiración parisina con elegancia moderna,
+            glamour americano y una experiencia exclusiva para cada cliente.
+        </p>
+        <a href="#productos" class="btn">Explorar Colección</a>
+    </div>
+</section>
+
+<section class="reveal">
+    <div class="section-title">
+        <h2>Nuestra Esencia</h2>
+        <p>Parisian Chic • French Boutique • Luxury Minimalist</p>
+    </div>
+
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=900&q=80">
+
+        <div class="about-text">
+            <p>
+                Crystal Beauty redefine la experiencia del maquillaje de lujo.
+                Nuestra colección combina tendencias internacionales,
+                sofisticación francesa y un estilo moderno inspirado
+                en las boutiques premium de Nueva York y Los Ángeles.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="productos" class="reveal">
+
+<div class="section-title">
+    <h2>Colección Premium</h2>
+</div>
+
+<div class="filters">
+<button onclick="filterProducts('all')">Todos</button>
+<button onclick="filterProducts('labios')">Labios</button>
+<button onclick="filterProducts('rostro')">Rostro</button>
+<button onclick="filterProducts('ojos')">Ojos</button>
+</div>
+
+<div class="products">
+
+<div class="card labios">
+<img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Luxury Lipstick</h3>
+<p class="price">$18.99</p>
+</div>
+</div>
+
+<div class="card rostro">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Silk Foundation</h3>
+<p class="price">$24.99</p>
+</div>
+</div>
+
+<div class="card ojos">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Diamond Palette</h3>
+<p class="price">$29.99</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="sucursal" class="reveal">
+
+<div class="branch">
+<h3>Crystal Beauty</h3>
+<p>
+Sucursal oficial especializada en maquillaje profesional,
+productos premium y asesoría personalizada.
+</p>
+</div>
+
+</section>
+
+<section id="ubicacion" class="reveal">
+
+<div class="section-title">
+<h2>Ubicación</h2>
+</div>
+
+<div class="location-box">
+
+<div>
+<h3>Visítanos</h3>
+<br>
+<p>Dirección de tu negocio aquí.</p>
+<br>
+<p>Guayaquil, Ecuador</p>
+</div>
+
+<div class="map">
+<iframe
+src="https://www.google.com/maps?q=Guayaquil,Ecuador&output=embed">
+</iframe>
+</div>
+
+</div>
+
+</section>
+
+<section id="contacto" class="reveal">
+
+<div class="section-title">
+<h2>Contacto</h2>
+</div>
+
+<div class="contact">
+
+<form id="contactForm">
+<input type="text" placeholder="Nombre" required>
+<input type="email" placeholder="Correo electrónico" required>
+<textarea rows="6" placeholder="Mensaje"></textarea>
+<button type="submit">Enviar Mensaje</button>
+</form>
+
+<div>
+<h3>Crystal Beauty</h3>
+<br>
+<p>📞 +593 999 999 999</p>
+<br>
+<p>✉ contacto@crystalbeauty.com</p>
+<br>
+<p>🕒 Lunes - Sábado</p>
+<br>
+<p>09:00 AM - 07:00 PM</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Crystal Beauty • Luxury Makeup Boutique
+</footer>
+
+<script>
+
+/* filtros */
+
+function filterProducts(category){
+
+const cards=document.querySelectorAll('.card');
+
+cards.forEach(card=>{
+
+if(category==='all'){
+card.style.display='block';
+}
+else{
+card.style.display=
+card.classList.contains(category)
+?'block':'none';
+}
+
+});
+
+}
+
+/* animaciones */
+
+const reveals=document.querySelectorAll('.reveal');
+
+window.addEventListener('scroll',()=>{
+
+reveals.forEach(el=>{
+
+let top=el.getBoundingClientRect().top;
+
+if(top < window.innerHeight-100){
+el.classList.add('active');
+}
+
+});
+
+});
+
+/* contacto */
+
+document
+.getElementById('contactForm')
+.addEventListener('submit',function(e){
+
+e.preventDefault();
+
+alert(
+'Gracias por contactarnos. Te responderemos pronto.'
+);
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
